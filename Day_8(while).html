@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        // let a = 1;
+        // while (a <= 10) {
+        //     document.write("Hello world <br>")
+        //     a++;
+        // }
+
+        // // natural number
+        // let b = 1;
+        // while (b <= 100) {
+        //     document.write(b + " ");
+        //     b++;
+        // }
+
+        // let no = 2;
+        // var sum = 0;
+        // while (no <= 100) {
+        //     if (no % 2 == 0) {
+        //         document.write(no + " ");
+        //         sum += no;
+        //     }
+        //     no++;
+        // }
+        // document.write(`<h1>Total sum ${sum}</h1>`);
+
+        // nested while
+
+        // let a = 1;
+        // while (a <= 15) {
+        //     document.write("<br>" + a + "<br>");
+
+        //     let b = 1;
+        //     while (b <= 10) {
+        //         document.write(b * a + " ");
+        //         b++;
+        //     }
+
+        //     a++;
+        // }
+
+        document.write("<table border='1' cellspacing='0' cellpadding='10' width='100%'>")
+        let d = 2;
+        while (d <= 15) {
+            document.write("<tr>");
+            let x = 1;
+            while (x <= 10) {
+                var res = d * x;
+                document.write("<td>" + res + "</td>")
+                x++;
+            }
+            d++;
+            document.write("</tr>");
+        }
+        document.write("</table>")
+    </script>
+
+</body>
+
+</html>

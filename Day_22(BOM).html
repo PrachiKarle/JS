@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <button onclick="history.back()">Go back</button>
+    <button onclick="history.forward()">Go forward</button>
+    <button onclick="history.go(-2)">Directly Go</button>
+
+    <button onclick="window.print()">Print Here</button>
+
+    <button onclick="window.open('https://www.amazon.in','chrome','height=400 width=400')">Open Window</button>
+    <button onclick="window.close()">Close Window</button>
+
+    <script>
+        // var doc = document;
+        // console.log(doc);
+
+        // var result = window;
+        // console.log(result);
+
+        // var result2 = this;
+        // console.log(result2);
+
+
+        // var data1 = window.alert("Hello World");
+        // console.log(data1);
+
+        // var data2 = confirm("Are you sure?");
+        // console.log(data2);
+
+        // var data3 = prompt("Enter your name", 'Abc');
+        // alert("Your name is " + data3);
+        // console.log(data3);
+
+        var his = window.history;
+        console.log(his);
+
+
+        var loc = window.location;
+        console.log(loc);
+
+        console.log(loc.host);
+        console.log(loc.hostname);
+        console.log(loc.protocol);
+        console.log(loc.port);
+        console.log(loc.pathname);
+
+        var nav = navigator;
+        console.log(nav);
+        console.log(nav.cookieEnabled);
+        console.log(nav.appCodeName);
+        console.log(nav.appName);
+        console.log(nav.geolocation);
+        console.log(nav.clipboard);
+
+        var scr = window.screen;
+        console.log(scr);
+
+        console.log('AvailHeight: ' + scr.availHeight)
+        console.log('height: ' + scr.height);
+        console.log(scr.colorDepth)
+
+        console.log('Inner Height: ' + window.innerHeight);
+        console.log('Outer Height: ' + window.outerHeight);
+        console.log('Inner Width: ' + window.innerWidth);
+        console.log('Outer Width: ' + window.outerWidth);
+    </script>
+</body>
+
+</html>

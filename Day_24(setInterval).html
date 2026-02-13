@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <button onclick="startInterval()">Start Animation</button>
+    <button onclick="stopInterval()">Stop Animation</button>
+    <hr><br>
+    <img src="./teddy.jpg" alt="" id="img">
+
+    <script>
+        var mar = 0;
+        const demo1 = () => {
+            mar += 50;
+            img.style.marginLeft = mar + "px";
+        }
+        var x;
+        function startInterval() {
+            x = setInterval(demo1, 1000);
+        }
+
+        setInterval(function () {
+            alert("Hello Set Interval")
+        }, 3000);
+
+        function stopInterval() {
+            alert("stop interval");
+            clearInterval(x);
+        }
+    </script>
+</body>
+
+</html>

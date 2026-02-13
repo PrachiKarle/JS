@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <button onclick="Demo2()">Click Here</button>
+    <button onclick="add()">Addition</button>
+    <button onclick="ChangeColor()">Change Color</button>
+    <p id="data">Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti sunt, pariatur ullam sit possimus rem
+        cumque animi placeat eos doloribus soluta doloremque explicabo dicta ex consectetur voluptates nesciunt, ipsa
+        ratione?</p>
+
+    <script>
+        alert("Hello, Alert Function");
+        function Demo() {
+            alert("Hello, Function in JS");
+        }
+        Demo();
+
+        function Demo2() {
+            alert("Hello, function on click event");
+        }
+
+        function add() {
+            alert(100 + 100);
+        }
+        function ChangeColor() {
+            var res = document.getElementById('data').innerHTML;
+            console.log(res);
+
+            document.getElementById('data').innerHTML = "Welcome to the morden JS";
+
+            document.getElementById('data').style.color = "orange";
+        }
+    </script>
+</body>
+
+</html>

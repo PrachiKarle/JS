@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      function camelize(str) {
+        return str
+          .split("-")
+          .map((val, ind) => {
+            return ind == 0 ? val : val[0].toUpperCase() + val.slice(1);
+          })
+          .join("");
+      }
+
+      console.log(camelize("background-color"));
+
+      function filterRange(arr, start, end) {
+        return arr.filter((val) => {
+          return val >= start && val <= end;
+        });
+      }
+
+      let a = [5, 3, 8, 1];
+      let filtered = filterRange(a, 1, 4);
+      //   alert(filtered);
+      //   alert(a);
+
+      function filterRangeInPlace(b, start, end) {
+        for (let i = 0; i < b.length; i++) {
+          let val = b[i];
+          if (val < start || val > end) {
+            b.splice(i, 1);
+            i--;
+          }
+        }
+      }
+      let b = [5, 3, 8, 1];
+      filterRangeInPlace(b, 1, 4);
+      console.log(b);
+
+      let arr = [5, 2, 1, -10, 8];
+      arr.sort(function (a, b) {
+        return b - a;
+      });
+      document.write(arr);
+
+      let arr1 = ["HTML", "JavaScript", "CSS"];
+      function copySorted(arr1) {
+        // let arr2=Array.from(arr1);
+        // return arr2.sort();
+        return Array.from(arr1).sort();
+        // return arr1.valueOf().sort();
+      }
+      let sorted = copySorted(arr1);
+      alert(sorted);
+      alert(arr1);
+
+      //   let john = { name: "John", age: 25 };
+      //   let pete = { name: "Pete", age: 30 };
+      //   let mary = { name: "Mary", age: 28 };
+      //   let users = [john, pete, mary];
+
+      //   let names = users.map((val) => val.name);
+      //   alert(names); // John, Pete, Mary
+
+      let john = { name: "John", surname: "Smith", id: 1 };
+      let pete = { name: "Pete", surname: "Hunt", id: 2 };
+      let mary = { name: "Mary", surname: "Key", id: 3 };
+
+      let users = [john, pete, mary];
+
+     var userMapped=Array.from(users);
+     console.log(userMapped)
+     
+    </script>
+  </body>
+</html>

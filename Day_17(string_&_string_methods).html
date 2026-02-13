@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let str = "Modern JS";
+        console.log(str);
+        console.log(typeof str);
+
+        var str1 = new String("ReactJS");
+        console.log(str1);
+        console.log(typeof str1);
+
+        var userName = "XYZ";
+        console.log(userName.length);
+
+        let skill = "Modern JS";
+        console.log(skill.slice(0, 4));//Mode (start,e+1)
+        console.log(skill);
+
+        console.log(skill.slice());
+        console.log(skill.slice(3, 5));//er
+        console.log(skill.slice(-3, -1));// JS
+
+        console.log(skill.substring(3, 5));//er
+        console.log(skill.substring(-3, -1));
+        console.log(skill.substring());
+
+        console.log(skill.substr(3, 5));
+        console.log(skill);
+        console.log(skill.substr(3));
+        console.log(skill.substr());
+
+        let emp_skill = "cloud computing";
+        console.log(emp_skill.toUpperCase());
+        console.log(emp_skill.toLowerCase());
+        console.log(emp_skill.indexOf('c'));
+        console.log(emp_skill.lastIndexOf('c'));
+        console.log(emp_skill.charAt(6));
+        console.log(emp_skill.charCodeAt(6));
+        // alert(emp_skill.at(-1));
+        // alert(emp_skill[-1]);//undefined;
+
+        let str3 = "Front End Developer";
+        console.log(str3.split());
+        console.log(str3.split(''));
+        console.log(str3.split(' '));
+        // alert(str3.split(' ').reverse().join(' '));
+
+        var skill1 = "AWS";
+        var skill2 = "React";
+        console.log(skill1 + skill2);
+        console.log(`${skill1} ${skill2}`);
+        console.log(skill2.concat(skill1));
+
+        var tech = "HTML CSS CSS";
+        // var strname="CSS";
+        // alert(tech.replace('CSS', 'MUI'));
+        // alert(tech.replace(/"CSS"/gi,"MUI"));
+        console.log(tech);
+
+        var emp_role = " React Dev ";
+        console.log(emp_role);
+        console.log(emp_role.length);
+        alert(emp_role.includes("d"));
+
+        // var data1 = emp_role.trimStart();
+        // console.log(data1);
+        // console.log(data1.length);
+
+        // var data2 = emp_role.trimEnd();
+        // console.log(data2);
+        // console.log(data2.length);
+
+        // var data3 = emp_role.trim();
+        // console.log(data3);
+        // console.log(data3.length);
+
+        console.log(emp_role.trim());
+        console.log(emp_role);
+        // var a = "ABC";
+        // console.log(a.padStart(10, "#"));
+        // console.log(a.padStart(5, '*'));
+        // console.log(a.padEnd(5, '$'));
+
+        // alert(emp_role.slice(0, 3));
+        // alert(emp_role.slice(-3, -1));
+        // alert(emp_role.substring(0, 3));
+        // alert(emp_role.substring(-3, -1));
+        // alert(emp_role.substr(0, 5));
+    </script>
+</body>
+
+</html>

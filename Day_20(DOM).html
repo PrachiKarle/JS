@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 id="data">HTML DOM Element</h1>
+    <button onclick="domHandler()">Click Here</button>
+
+    <p class="data2">Hello 1</p>
+    <p class="data2">Hello 2</p>
+    <p class="data2">Hello 3</p>
+    <p class="data2">Hello 4</p>
+    <p class="data2">Hello 5</p>
+
+    <br>
+    <hr>
+
+    <input type="text" name="username" id="username" class="username" value="John Peeter">
+
+    <script>
+        //document
+        var doc = document;
+        console.log(doc);
+        console.log(doc.body);
+        console.log(doc.head);
+
+        //by id
+        function domHandler() {
+            var res1 = document.getElementById('data');
+            console.log(res1);
+            console.log(res1.innerHTML);
+            res1.innerHTML = "Hello Regular DOM";
+            res1.style.color = "red";
+        }
+
+        //by class
+        var res2 = document.getElementsByClassName('data2');
+        console.log(res2);
+        console.log(res2.innerHTML);
+
+        console.log(res2[0].innerHTML);
+        console.log(res2[4].innerHTML);
+
+        for (let i = 0; i < res2.length; i++) {
+            console.log(res2[i].innerHTML);
+        }
+
+        res2[1].innerHTML = "Hello New Content";
+
+        for (let i = 0; i < res2.length; i++) {
+            res2[i].innerHTML = "New content";
+        }
+
+        //by tag name
+        var res4 = document.getElementsByTagName('p')[0];
+        console.log(res4.innerHTML);
+
+        res4.innerHTML = "Tag name content";
+
+        // //by name
+        var res5 = document.getElementsByName('username')[0];
+        console.log(res5);
+        console.log(res5.value);
+        res5.value = "Prachi";
+
+        //query selector
+        // var res6 = document.querySelector('#data').innerHTML;
+        // var res6 = document.querySelector('.data2').innerHTML;
+        var res6 = document.querySelector('input').value;
+        alert(res6);
+
+        var res7 = document.querySelectorAll('.data2')[0].innerHTML;
+        console.log(res7);
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        const obj = {
+            p_id: "#1234",
+            p_name: "Apple",
+            p_ram: "8GB",
+            p_rom: "128GB",
+            p_os: "IOS 17",
+        }
+        // obj.p_ram = "16GB";
+        // obj.p_brand = "IPhone 15";
+        // console.log(obj);
+
+        console.log(Object.keys(obj));
+        console.log(Object.getOwnPropertyNames(obj));
+        console.log(Object.values(obj));
+        console.log(Object.entries(obj));
+
+        // for (let x of Object.entries(obj)) {
+        //     console.log(x);
+        // }
+
+        console.log(Object.is(10, 20));
+        console.log(Object.is(10, 10));
+        console.log(Object.is(10, "10"));
+
+        alert(isNaN(10));
+
+
+        const obj2 = {
+            name: 'XYZ',
+            skill: 'React',
+            role: 'Intern',
+        }
+        // Object.freeze(obj2);
+        // obj2.name = "ABC";
+        // obj2.age = "25";
+        // delete obj2.skill;
+        // console.log(obj2);
+
+        Object.seal(obj2);
+        obj2.name = "ABC";
+        obj2.age = "25";
+        delete obj2.skill;
+        console.log(obj2);
+
+        // console.log(Object.isFrozen(obj2));
+        // console.log(Object.isSealed(obj2));
+        // console.log(Object.isExtensible(obj2));
+
+        const obj3 = {
+            name: "XYZ",
+            age: 23,
+        }
+        const obj4 = {  
+            skill: "AWS",
+            role: "Front end",
+        }
+        const obj5 = {
+            position: "Aws"
+        }
+        console.log(Object.assign(obj4, obj3, { id: 1 }, obj5));
+        console.log(obj3);
+        console.log(obj4);
+        console.log(obj3.hasOwnProperty('name'));
+        console.log(Object.getPrototypeOf(obj2));
+        console.log(Object.getOwnPropertyDescriptors(obj2));
+    </script>
+</body>
+
+</html>

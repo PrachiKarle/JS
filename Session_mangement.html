@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      localStorage.setItem("user", JSON.stringify({ id: 1, name: "John" }));
+      const user = JSON.parse(localStorage.getItem("user"));
+      console.log(user);
+      localStorage.removeItem("user");
+      const user1=JSON.parse(localStorage.getItem("user"));
+      console.log(user1);//null
+    </script>
+  </body>
+</html>

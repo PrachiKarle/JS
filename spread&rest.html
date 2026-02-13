@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <script>
+    //spread operator
+     var arr=[1,2,3,4,6];
+     var arr1=[5,7,8,9];
+     console.log(...arr);
+     document.write(...arr);
+     
+    console.log(Math.min(...arr));
+    console.log(Math.max(...arr));
+
+    console.log([...arr,...arr1]);
+
+    var obj1={
+        'a':2,
+        'b':3,
+        'c':4
+    };
+    var obj2={
+        'd':2,
+        'e':3,
+        'f':4
+    };
+    console.log({...obj1,...obj2});
+
+    //rest operator
+    function add(x,y,z){
+        return x+y+z;
+    }
+    console.log(add(...arr));
+
+    //array destrcturing
+    const [first, second, ...rest] = [1, 2, 3, 4, 5]
+    console.log(first);
+    console.log(second);
+    console.log(rest);
+   </script> 
+</body>
+</html>

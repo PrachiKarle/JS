@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      //object destructuring
+      var details={
+          name:"Prachi",
+          contact:"9876543210",
+          email:"prachi@gmail.com",
+      }
+      const {name,contact,email}=details;
+      console.log(name+" "+contact+" "+email);
+
+      //array destructuring
+      const myArray = ['apple', 'banana', 'cherry'];
+      const [fruit1,fruit2,fruit3]=myArray;
+      document.write(fruit1+"<br>")
+      document.write(fruit2+"<br>")
+      document.write(fruit3+"<br>")
+
+      //remenaming variable in obj
+      const person = { firstName: 'John', lastName: 'Doe' };
+      const {firstName:fname,lastName:lname}=person;
+      document.write(fname+"<br>")
+      document.write(lname+"<br>")
+
+      //default values
+      const arr=[1];
+      //not modify original
+      const [a,b=2,c=3]=arr;
+      console.log(arr);
+      document.write(a+"<br>")
+      document.write(b+"<br>")
+      document.write(c+"<br>")
+
+      //nested arr
+      const nestedArray = ['one', ['two', 'three']];
+      const [first,[second,third]]=nestedArray;
+      console.log(first)
+      console.log(second)
+      console.log(third)
+
+      //nested obj-not possible
+    //   var obj={
+    //       name:"Prachi",
+    //       marks:{
+    //           maths:90,
+    //           science:85,
+    //       }
+    //   };
+
+    //   const {name,{math,science}}=obj;
+    //   console.log(name);
+    //   console.log(math);
+    //   console.log(science)
+    </script>
+  </body>
+</html>

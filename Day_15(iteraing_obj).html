@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        // const obj = {
+        //     p_id: 1234,
+        //     p_name: "Laptop HP",
+        //     p_category: "Electronics",
+        //     p_price: 49999,
+        //     p_brand: ["HP", "Lenovo", "Apple", "Sony", "Toshiba", "XIAMOI", "Samsung", { p_ram: '8GB' }],
+        //     p_subbrand: {
+        //         brand1: "HP Pavilion",
+        //         brand2: "HP 14"
+        //     }
+        // }
+        // console.log(obj);
+        // console.log(obj.p_price);
+        // console.log(obj.p_brand);
+        // console.log(obj.p_brand[3]);
+        // console.log(obj.p_brand[7].p_ram);
+
+        const userData = {
+            user_name: "John Peeter",
+            user_ctc: "20 LPA",
+            user_domain: "Web Dev",
+            user_skill: {
+                skill1: "AWS",
+                skill2: "ReactJS",
+                skill3: "NodeJS",
+            }
+        }
+        console.log(userData);
+
+        for (let keys in userData) {
+            // console.log(keys);
+            // console.log(userData[keys]);
+            console.log(`${keys}:${userData[keys]}`);
+        }
+
+        for (let keys in userData.user_skill) {
+            console.log(keys + " " + userData.user_skill[keys]);
+        }
+    </script>
+
+</body>
+
+</html>

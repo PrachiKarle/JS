@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <label for="">Emp Name:</label>
+    <input type="text" name="emp_name" id="emp_name" onfocus="demo1()" onblur="demo2()">
+    <br>
+    <hr>
+    <input type="text" id="data1" onfocus="demo3('data2')">
+    <input type="text" id="data2" onfocus="demo3('data1')">
+    <br><br>
+    <input type="text" id="data4" value="Front end" onselect="demo4()">
+
+    <br>
+    <br>
+    <hr>
+
+    <label for="">Choose Your Education:</label> &nbsp;
+
+    <select name="user_edu" id="user_edu" onchange="User_Edu()">
+        <!-- <select name="user_edu" id="user_edu" onchange="alert(user_edu.value)"> -->
+        <option value="">_select_</option>
+        <option value="MCS/MCS">MCS/MCA</option>
+        <option value="BCS/BCA">BCS/BCA</option>
+        <option value="ME/M-MTECH">ME/M-MTECH</option>
+        <option value="BE/B-MTECH">BE/B-MTECH</option>
+        <option value="Other">Other</option>
+    </select>
+    <hr><br>
+    <!-- <form action="" onsubmit="alert('Form submitted Successfully')"> -->
+    <form action="" onsubmit="return confirm('Are you Sure ?')">
+        <!-- <form action="" onsubmit="saveForm()"> -->
+        <label for="">Your Email</label>
+        <input type="email" id="email" placeholder="enter your mail">
+        <br><br>
+        <label for="">Password</label>
+        <input type="password" id="pass">
+
+        <button>Submit Form</button>
+        <button type="submit">Save Form</button>
+        <input type="submit" value="Submit button" id="">
+        <button type="button">Normal Button</button>
+    </form>
+
+
+    <script>
+        function demo1() {
+            document.getElementById('emp_name').style.backgroundColor = "orange";
+        }
+        const demo2 = () => {
+            document.getElementById('emp_name').style.backgroundColor = "navy";
+        }
+        const demo3 = (result) => {
+            document.getElementById(result).style.backgroundColor = "tomato";
+        }
+        const demo4 = () => {
+            var res = document.getElementById('data4').value;
+            alert(`You selected ${res}`);
+        }
+
+        function User_Edu() {
+            var r = document.getElementById('user_edu').value;
+            alert("Congrats Your Education Is " + r);
+        }
+
+        const saveForm = () => {
+            alert("Hello");
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .box1 {
+            height: 400px;
+            width: 400px;
+            background-color: orange;
+            /* margin: 50px auto; */
+            float: left;
+        }
+
+        .box2 {
+            height: 400px;
+            width: 400px;
+            background-color: aqua;
+            margin-left: 50px;
+            float: left;
+        }
+    </style>
+</head>
+
+<body>
+    <br>
+    <button onclick="alert('Hello Clicked event')">Click Here 1(onclick)</button>
+    <button ondblclick="demo1()">Click Here 2(ondblclick)</button>
+    <button oncontextmenu="alert('Hello onContextMenu events')">Click Here 3(oncontextmenu)</button>
+    <br><br>
+    <hr>
+    <div class="box1" id="box1" onmouseover="demo2()" onmouseleave="demo3()"></div>
+    <div class="box2" id="box2" onmouseenter="demo4()" onmouseout="demo5()" onmousedown="demo6()" onmouseup="demo7()"
+        onmousewheel="alert('onmousewheel event')" onmousemove="console.log('onmousemove')"></div>
+    <script>
+        function demo1() {
+            alert("Hello dblclicked event");
+        }
+        const demo2 = () => {
+            document.getElementById('box1').style.backgroundColor = "pink";
+        }
+        const demo3 = () => {
+            document.getElementById('box1').style.backgroundColor = "navy";
+        }
+        const demo4 = () => {
+            document.getElementById('box2').style.backgroundColor = "magenta";
+        }
+        const demo5 = () => {
+            document.getElementById('box2').style.backgroundColor = "purple";
+        }
+        const demo6 = () => {
+            document.getElementById('box2').style.backgroundColor = "red";
+        }
+        const demo7 = () => {
+            document.getElementById('box2').style.backgroundColor = "teal";
+        }
+    </script>
+</body>
+
+</html>

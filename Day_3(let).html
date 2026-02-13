@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        let name;
+        name = "Prachi";
+        console.log(name);
+
+        let age = "19";
+        age = "20";
+        console.log(age);
+
+        let emp_name = "ABC";
+        // let emp_name = "XYZ";
+        console.log(emp_name);
+
+
+        // eg 1
+        let no = 100;
+        console.log(no);
+        if (true) {
+            let no = 200;//local
+            console.log(no);
+        }
+        console.log(no);
+
+        // eg 2
+        let Age = 20;
+        console.log(Age);
+        function A() {
+            let Age = 25;//local
+            console.log(Age);
+        }
+        A();
+        console.log(Age);
+    </script>
+</body>
+
+</html>

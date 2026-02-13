@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body onload="alert('onload event called')" onscroll="demo1()" onresize="demo2()" style="height: 200vh">
+    <script>
+        function demo1() {
+            alert("Onscroll event called");
+        }
+        function demo2() {
+            alert("Onresize event called");
+
+            console.log("Inner Width is " + window.innerWidth);
+            console.log("Outer Width is " + window.outerWidth);
+            console.log("Inner Height is" + window.innerHeight);
+            console.log("Outer Height is" + window.outerHeight);
+        }
+
+    </script>
+</body>
+
+</html>

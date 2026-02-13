@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        //callback hell
+        function A(fname) {
+            console.log("Function A " + fname);
+
+            function X() {
+                console.log("Function X");
+            }
+            function Y(callback) {
+                callback();
+                console.log("Function Y");
+            }
+            Y(X);
+        }
+        function B(callback, lname) {
+            callback("John ");
+            console.log("Function B " + lname);
+        }
+        B(A, "Peeter");
+
+        // function X() {
+        //     function Y() {
+        //         console.log("Hello Nested Normal Function");
+        //     }
+        //     Y();
+        // }
+        // X();
+
+        // function Add(x, y) {
+        //     function sum(a, b) {
+        //         console.log(a + b);
+        //     }
+        //     sum(x, y);
+        // }
+        // Add(100, 200);
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+
+  <body>
+    <script>
+      const arr = ["A", "B", "C", 50, 100, 200, 400];
+      console.log(Array.isArray(arr));
+      console.log(Array.isArray("10"));
+      console.log(Array.isArray({ name: "Vaibhav" }));
+
+      const arr1 = [100, 200, 300, 400, 600, 800];
+      console.log(arr1);
+      console.log(arr1.reverse());
+      // alert(arr1);
+      for (let i = arr1.length - 1; i >= 0; i--) {
+        console.log(arr1[i]);
+      }
+
+      const data = ["A", "X", "C", "D", "Z", "B", 10, 20];
+      // alert(data.sort());
+      // alert(data);
+      const no = [20, 25, 23, 45, 90, 10, 40, 100];
+      console.log(no.sort());
+      console.log(no);
+      console.log(
+        no.sort(function (a, b) {
+          return b - a;
+        })
+      );
+
+      const arr3 = ["Front-end", "Backend", "MERN Stack", "UI Dev"];
+      console.log(arr3);
+      console.log(typeof arr3);
+      // alert(arr3.toString());
+      // alert(arr3.join(""));
+      // alert(arr3.join(" # "));
+
+      const arr4 = ["HTML", "CSS", "JS", "MUI"];
+      // alert(arr4.fill(""));
+      // alert(arr4);
+
+      const user = ["Manoj", "Suraj", "Nikhil", "Shewta", "Prajwal"];
+      console.log(user.includes("Suraj"));
+      console.log(user.includes("Prachi"));
+
+      var arr5 = ["ABC", "XYZ", "PQR"];
+      console.log(arr5);
+      console.log(arr5.valueOf());
+
+      const arr6 = [10, 20, 30, 40, 50];
+      console.log(arr6.keys());
+      for (let x of arr6.keys()) {
+        console.log(x);
+      }
+
+      for (let x of arr6.entries()) {
+        console.log(x);
+      }
+
+      console.log(Array.from(arr6.values()));
+      const arr7 = [1, 2, 3, [2, 3]];
+      console.log(arr7);
+      console.log(arr7.flat());
+      // console.log(arr7);
+
+      var str = "Prachi Karle";
+      console.log(Array.from(str));
+
+      var ages = [15, 18, 19, 20];
+      console.log(
+        ages.filter((val, ind, ages) => {
+          return val > 18;
+        })
+      );
+      console.log(ages);
+
+      console.log(ages.some((ages) => ages < 18));
+      console.log(ages.every((ages) => ages < 18));
+      console.log(ages.reduce((prev, curr) => prev + curr, 0));
+
+      // alert(ages.find((val)=> {return val==18}));
+      // alert(ages.some((val)=>val<15));
+      // alert(ages.every((val)=>val>14));
+      // alert(ages.reduce((prev,curr)=>prev+curr, 0));
+
+      var a=[1,2,4,2,2,4,1];
+      alert(a.filter((val,ind)=>{return ind==a.indexOf(val)}));
+    </script>
+  </body>
+</html>

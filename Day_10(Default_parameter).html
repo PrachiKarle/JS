@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+
+  <body>
+    <script>
+      function user(a, b, c) {
+        console.log(a + b + c);
+        return c;
+      }
+      user(100, 20, 40);
+      user(50, 50, 10);
+      alert(user(50, 50)); //NaN
+
+      // function add(x, y, z) {
+      //     return x + y + z;
+      // }
+      // var res = add(10, 20, 30);
+      // alert(res);
+
+      // function sum(a = 0, b = 0, c = 0) {
+      //     console.log(a + b + c);
+      // }
+      // sum(10, 30, 40);
+      // sum(10, 30);
+      // sum(10);
+      // sum();
+
+      // function User(fname = "XYZ", lname = "ABC") {
+      //     console.log(fname + lname);
+      // }
+      // User('John', 'Peeter');
+      // User('John');
+    </script>
+  </body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        var math = Math;
+        console.log(math);
+        console.log(math.PI);
+        console.log(Math.PI);
+        console.log(Math.LN10);
+
+        console.log(math.min(10, 30, 500, 200, 600));
+        console.log(math.max(10, 30, 500, 200, 600));
+
+        var arr = [100, 400, 450, 600, 50, 250];
+        console.log(math.min(arr));//nan
+
+        console.log(math.min(...arr));
+        console.log(math.max(...arr));
+
+        console.log(math.round(23.45));//23
+        console.log(math.floor(23.45));//23
+        console.log(math.ceil(23.45));//24
+        console.log(math.trunc(23.45));//23
+
+        console.log(math.round(45.56));//46
+        console.log(math.floor(45.56));//45
+        console.log(math.ceil(45.56));//46
+        console.log(math.trunc(45.56));//45
+
+        console.log(Math.fround(23.2));
+        console.log(Math.random());
+        console.log(Math.random() * 100);
+        // alert(Math.random() * 10000);
+
+
+        alert(Math.trunc(Math.random() * 10000));
+
+        console.log(Math.cbrt(27));
+        console.log(Math.cbrt(125));
+        console.log(Math.sqrt(225));
+        console.log(Math.sqrt(260));
+
+        console.log(Math.pow(2, 2));
+        console.log(Math.pow(3, 3));
+
+        console.log(Math.ceil(-23.23));
+        console.log(Math.floor(-23.23));
+    </script>
+</body>
+
+</html>

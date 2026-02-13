@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      //call method
+        // function greet(name) {
+        //   return `Hello, ${name}! You are a ${this.gender}`;
+        // }
+        // const person = { gender: "Boy " };
+        // console.log(greet.call(person, "John"));
+
+      //apply method
+        // function greet(name, title) {
+        //   return `Hello ${this.title} ${name}, I'm ${title} `;
+        // }
+        // const person = { title: "Mr." };
+        // const args = ["John", "Doctor"];
+        // console.log(greet.apply(person,args));
+
+      //bind method
+      function greet(name) {
+        return `Hello ${name}, You are ${this.title}`;
+      }
+      const person = { title: "Enginer " };
+      const greetPerson = greet.bind(person);
+      console.log(greetPerson("Prachi"));
+
+    </script>
+  </body>
+</html>

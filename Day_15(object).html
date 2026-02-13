@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // literal way
+        // const obj = {
+        //     id: 1,
+        //     user_name: 'XYZ',
+        //     user_skill: 'AWS',
+        //     user_position: 'Cloud Engineer',
+        //     isEligible: true,
+        //     tech: ["AWS", "NodeJS", "JS"]
+        // }
+        // console.log(obj);
+        // console.log(obj.user_skill);
+        // console.log(obj['user_skill']);
+
+        // // create instance
+        // const obj1 = new Object();
+        // obj1.id = 1;
+        // obj1.emp_name = "John";
+        // obj1.emp_role = "Full Time";
+        // console.log(obj1);
+
+        // console.log(window);
+        // console.log(this);
+
+        // constructor way
+        function User(id, skill, name) {
+            this.id = id;
+            this.skill = skill;
+            this.name = name;
+        }
+        var res = new User(123, "MERN Stack", "XYZ");
+        console.log(res);
+
+
+        // // typeof
+        // const obj3 = {
+        //     id: 1,
+        //     name: "ABC",
+        //     skill: "ReactJS",
+        // }
+        // console.log(obj3);
+        // console.log(typeof obj3);
+
+        // var no = 20;
+        // console.log(no);
+        // console.log(typeof no);
+
+        // var no2 = new Number(20);
+        // console.log(no2);
+        // console.log(typeof no2);
+
+        // var str = "MUI";
+        // console.log(str);
+        // console.log(typeof str);
+
+        // var str1 = new String("ReactJS");
+        // console.log(str1);
+        // console.log(typeof str1);
+
+        // var isEligible = true;
+        // console.log(isEligible);
+        // console.log(typeof isEligible);
+
+        // var isEligible2 = new Boolean(true);
+        // console.log(isEligible2);
+        // console.log(typeof isEligible2);
+
+        // var arr = [10, 20, 30, 40];
+        // console.log(arr);
+        // console.log(typeof arr);
+
+        // var arr1 = new Array('A', 'B', 'C');
+        // console.log(arr1);
+        // console.log(typeof arr1);
+    </script>
+</body>
+
+</html>

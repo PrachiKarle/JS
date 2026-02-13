@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <button id="btn1">Add Event Listener</button>
+    <button onclick="removeEvent()">Remove Event</button>
+
+    <script>
+        const fun1 = () => {
+            alert('Hello addEventLisetner method')
+        }
+        btn1.addEventListener('click', fun1);
+
+        function removeEvent() {
+            alert("Successfully Removed");
+            btn1.removeEventListener('click', fun1);
+        }
+    </script>
+</body>
+
+</html>

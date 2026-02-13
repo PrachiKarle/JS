@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 id="todaydate"></h1>
+    <script>
+        let today = new Date();
+        document.write(`<h1>${today}</h1>`);
+
+        document.write(`Current Year us ${today.getFullYear()}<br>`);
+        document.write(`Current Month is ${today.getMonth()}`);
+        console.log(today.getDate());
+        console.log(today.getDay());
+        console.log(today.getHours());
+
+        // // //1
+        var newDate = new Date('August 23 2025,10:10:10');
+        console.log(newDate);
+
+        // // //2
+        var newDate = new Date();
+        newDate.setFullYear(2030);
+        newDate.setMonth(8);
+        newDate.setHours(9);
+        console.log(newDate);
+
+        var date = new Date();
+        // alert(date);
+        alert(date.toLocaleDateString());
+        alert(date.toLocaleTimeString());
+        alert(date.toLocaleString());
+
+        function digitalClock() {
+            document.getElementById('todaydate').innerText = new Date().toLocaleTimeString;
+        }
+        setInterval(digitalClock, 1000);
+
+
+    </script>
+</body>
+
+</html>

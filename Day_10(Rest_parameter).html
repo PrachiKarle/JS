@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        function Demo(a = 0, b = 0, c = 0, ...result) {
+            console.log(a + b + c);
+            console.log(arguments);
+            console.log(result);
+
+            var sum = a + b + c;
+            for (let x of result) {
+                console.log(x);
+                sum += x;
+            }
+            console.log("sum=" + sum);
+        }
+        Demo(10, 20, 30, 100, 200, 300);
+    </script>
+</body>
+
+</html>

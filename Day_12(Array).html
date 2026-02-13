@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+
+  <body>
+    <script>
+      let arr = [
+        10,
+        20,
+        "Pritam",
+        "Suraj",
+        "Manoj",
+        true,
+        null,
+        ["HTML", "CSS", "JS"],
+      ];
+      console.log(arr);
+      console.log(arr[7]);
+
+      const skill = new Array("HTML", "CSS", "Bootstrap", "JS", "React");
+      console.log(skill);
+
+      let tech = [10, 20, 30, "Modern JS", "ChatGPT", "AI"];
+      console.log(tech);
+      console.log(tech.length);
+      // for (let i = 0; i < tech.length; i++) {
+      //     console.log(tech[i]);
+      // }
+      // for (let x of tech) {
+      //     console.log(x);
+      // }
+      for (let key in tech) {
+        console.log(key + "=" + tech[key]);
+      }
+
+      let no = new Array();
+      console.log(no);
+      // 0 to 50
+      // for (let i = 0; i <= 50; i++) {
+      //     no[i] = i;
+      // }
+      // console.log(no);
+
+      // 1 to 50
+      for (let i = 1; i <= 10; i++) {
+        no[i - 1] = i;
+      }
+      console.log(no);
+
+    //   var x = 0;
+    //   for (let i = 1; i <= 50; i++) {
+    //     no[x] = i;
+    //     x++;
+    //   }
+
+      alert([10] + [2]);
+      no[15] = 12;
+      alert(no[14]);
+      alert(no.length);
+
+      const data = [
+        100,
+        "React",
+        true,
+        ["Front end", "Back end", "AWS"],
+        { name: "Ashutosh", skill: "MERN", tech: ["JS"] },
+      ];
+      console.log(data);
+      console.log(data[1]);
+      console.log(data[3]);
+      console.log(data[3][2]);
+      console.log(data[4]);
+      console.log(data[4].skill);
+      console.log(data[4].tech[0]);
+
+      data[7]="Prachi";
+      console.log(data[6]);
+      console.log(data);
+
+      const arr5 = [1, 2, 3, 4];
+      arr5[7] = 4;
+      for (k of arr5) {
+        console.log(k);
+      }
+    </script>
+  </body>
+</html>

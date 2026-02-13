@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        // if 
+        let no = parseInt(prompt("Enter A no:", 0));
+        if (no % 2 == 0) {
+            alert(`Given number ${no} is even number`);
+        }
+        if (no % 2 != 0) {
+            alert(`Given number ${no} is odd number`);
+        }
+        // if-else
+        let msg = "Good Morning";
+        if (msg) {
+            alert("Best Luck Good day Ahead");
+        }
+        else {
+            alert("Hello, Welcome");
+        }
+
+        //eg1
+        let number = +prompt("Enter A number to check even or odd");
+        if (number % 2 == 0) {
+            console.log(`${number} is even`);
+        }
+        else {
+            console.log(`${number} is odd`);
+        }
+
+        //eg2
+        let shop_amt = +prompt("Enter your shop amount");
+        let disc = 0;
+
+        if (shop_amt >= 10000) {
+            disc = 20;
+        }
+        else {
+            disc = 0;
+        }
+        document.write(`<h1>Hello Dear your shopping amount is ${shop_amt}</h1>`)
+        var disc_amt = shop_amt * disc / 100;
+        document.write(`<h1>Hello, You get ${disc} % discount & your discounted amount is ${disc_amt}</h1>`)
+        var net_total = shop_amt - disc_amt;
+        document.write(`<h1>Your net total amount is <mark>${net_total}</mark>
+            </h1>`)
+    </script>
+</body>
+
+</html>

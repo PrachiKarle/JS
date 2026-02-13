@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box1 {
+            height: 400px;
+            width: 400px;
+            background-color: orange;
+            border: 5px solid red;
+            margin: 50px auto;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box1" id="divbox"></div>
+    <button onclick="start()">Start Timeout</button>
+    <button onclick="stop()">Stop Timeout</button>
+    <script>
+        // setInterval(function () {
+        //     alert("Hello SetInterval function");
+        // }, 5000);
+
+        // setTimeout(function () {
+        //     alert("SetTimeout called");
+        // }, 5000);
+
+        // var br = 0;
+        // setInterval(() => {
+        //     br += 10;
+        //     document.getElementById('divbox').style.borderRadius = br + "px"
+        // }, 1000);
+
+        function Demo1() {
+            document.getElementById('divbox').style.borderRadius = "100px";
+        }
+        var x;
+        function start() {
+            alert("Start Timeout");
+            x = setTimeout(Demo1, 2000);
+        }
+        const stop = () => {
+            alert("Stop Timeout");
+            clearTimeout(x);
+        }
+    </script>
+</body>
+
+</html>

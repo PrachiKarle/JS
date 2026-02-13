@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      class Person {
+        constructor(name, age) {
+          //private var
+          let _name = name;
+          this.getAge = () => age;
+          this.getName = () => _name;
+          this.setName = (newName) => {
+            _name = newName;
+          };
+        }
+      }
+
+      let person = new Person("Prachi", 20);
+      console.log(person.getName());
+      person.setName("Sakshi");
+      console.log(person.getName());
+    </script>
+  </body>
+</html>

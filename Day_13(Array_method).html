@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+
+        const arr1 = [100, 200, 300, 400];
+        // console.log(arr1);
+
+        console.log("Length:" + arr1.length);
+
+        arr1.push(1000);
+        // console.log(arr1);
+
+        arr1.unshift(50);
+        console.log(arr1);
+        // alert(arr1.push(2000));
+
+
+        const arr2 = [10, 20, 30, 40];
+        console.log(arr2);
+        arr2.pop();
+        console.log(arr2);
+        // alert(arr2.pop());
+        arr2.shift();
+        console.log(arr2);
+
+
+        const arr3 = [1000, 5000, 15000, 20000, 30000];
+    //    console.log(arr3);
+    //    console.log(arr3.splice(0));
+    //    console.log(arr3);
+    //    console.log(arr3.splice(0));
+
+        const arr4 = [50, 100, 150, 200, 250, 300];
+        console.log(arr4.splice(0, 0, 5000, 2000));
+        console.log(arr4);
+        // console.log(arr4.splice(-2, 2, 500));
+        // console.log(arr4);
+
+        const arr5 = ["HTML", "CSS", "ModernJS", "JS", "AWS", "NODEJS"];
+        console.log(arr5);
+        // var res = arr5.slice(0, 3);
+        // console.log(res);
+        // console.log(arr5.slice(2, 4));
+        // console.log(arr5.slice(2));
+        console.log(arr5.slice());
+        console.log(arr5.slice(0));
+
+
+        // const str = "MERN Stack";
+        // console.log(str.substring(0, 3));
+        // console.log(str.substring(-3, -2));
+        // console.log(str.substr(0, 3));
+
+        let arr6 = [10, 20, 30, 40, 50, 20, 70, 80];
+        alert(arr6.at(-1));
+        console.log(arr6.indexOf(50));
+        console.log(arr6.indexOf(20));
+        console.log(arr6.lastIndexOf(20));
+    </script>
+</body>
+
+</html>

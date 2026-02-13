@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .box1 {
+            height: 400px;
+            width: 400px;
+            background-color: orange;
+            margin: 50px auto;
+        }
+
+        .newbox {
+            height: 400px;
+            width: 400px;
+            background-color: pink;
+            margin: 50px auto;
+        }
+    </style>
+</head>
+
+<body>
+    <p id="para" class="abc pqr xyz">Lorem ipsum
+        <b> dolor sit amet consectetur adipisicing elit.</b> Labore, ea ipsa inventore rerum
+        voluptatibusvoluptatem temporibus adipisciducimus pariatur.
+    </p>
+
+    <button onclick="addclass()">Add Class</button>
+    <button onclick="removeClass()">Remove Class</button>
+    <button onclick="toggleClass()">Toggle Class</button>
+
+    <br>
+    <hr><br>
+    <div class="box1" id="divbox"></div>
+
+    <h1 id="data2">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ducimus ipsa molestiae porro repellendus
+        illo.</h1>
+
+    <script>
+        var res1 = document.getElementById('para').innerHTML;
+        console.log(res1);
+
+        // console.log(para.innerHTML);
+
+        var res2 = document.getElementById('para').innerText;
+        console.log(res2);
+
+        var res3 = document.getElementById('para').outerText;
+        console.log(res3);
+
+        var res4 = document.getElementById('para').textContent;
+        console.log(res4);
+
+        var res5 = document.getElementById('para').outerHTML;
+        console.log(res5);
+
+        var res6 = document.getElementById('para').classList;
+        console.log(res6);
+
+        const addclass = () => {
+            document.getElementById('divbox').classList.add('newbox');
+        }
+
+        const removeClass = () => {
+            document.getElementById('divbox').classList.remove('newbox');
+        }
+
+        const toggleClass = () => {
+            document.getElementById('divbox').classList.toggle('newbox');
+        }
+
+        var res8 = document.getElementById('para').className;
+        console.log(res8);
+
+        var res9 = document.getElementById('data2').getAttribute('id');
+        // var res9 = document.getElementById('data2').getAttribute('class');
+        console.log(res9);
+
+        document.getElementById('data2').setAttribute('class', 'newaddedbox');
+        console.log(document.getElementById('data2').classList);
+
+
+        document.write("<br><br>");
+        var h1 = document.createElement('h1');
+        h1.innerText = "Hello Dynamic heading elements";
+        document.body.appendChild(h1);
+
+        var mq = document.createElement('marquee');
+        mq.innerText = "Hello Dynamic marquee tag";
+        document.body.appendChild(mq);
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // function add(a,b,c){
+      //     return a+b+c;
+      // }
+      // console.log(add(1,2,3));
+
+        function add(no1) {
+          return function (no2) {
+            return function (no3) {
+              return no1 + no2 + no3;
+            };
+          };
+        }
+        console.log(add(10)(2)(3));
+
+        const no1=add(5);
+        // console.log(no1);
+        const no2=no1(2);
+        // console.log(no2);
+        const no3=no2(3);
+        console.log(no3);
+
+      //with arrow function
+
+    //   //   const ans=num1=>num2=>num3=>num1+num2+num3;
+    //   //   console.log(ans(10)(2)(3));
+    //   function prop(obj) {
+    //     return function (key) {
+    //       return obj[key];
+    //     };
+    //   }
+    //   const user = {
+    //     name: "Prachi",
+    //     age: 19,
+    //   };
+    //   const accessUser = prop(user);
+    //   document.write("<br>" + accessUser("name"));
+    //   document.write("<br>" + accessUser("age"));
+
+    //   const R = require("ramda");
+
+    //   const add = (x, y, z) => x + y + z;
+    //   const curriedAdd = R.curry(add);
+    //   console.log(curriedAdd(2)(3)); 
+    </script>
+  </body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //class
+        class Person{
+            #privateVar=10;
+            // constructor
+            constructor(name,age){
+                this.name=name;
+                this.age=age;
+            }
+            static a=10
+            static display(){
+                console.log("Static method");
+            }
+            greet(){
+                document.write(`Hello, ${this.name}. Your age is ${this.age}`)
+            }
+        }
+        //object
+        var obj=new Person("Prachi",19);
+        obj.greet();
+        // alert(obj.#privateVar);
+        alert(Person.a);
+        Person.display();
+    </script>
+</body>
+</html>
